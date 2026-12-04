@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>SunWay · טבלת מידות</title>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--mute:#666;--line:#d9d9d9;--bg:#f2f2f2}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Assistant,Arial,sans-serif;display:flex;flex-direction:column}
+header{flex:none;padding:20px 24px 12px;text-align:center}
+h1{margin:0;font-size:24px;font-weight:700}
+.sub{margin:4px 0 0;font-size:15px;color:var(--mute)}
+nav{flex:none;display:flex;align-items:center;justify-content:center;gap:10px;padding:4px 16px 12px}
+.tabs{display:flex;gap:4px;padding:4px;border-radius:12px;background:#e4e4e4;overflow-x:auto;max-width:100%}
+.tab{flex:none;min-height:40px;padding:0 16px;border:0;border-radius:9px;background:transparent;font:inherit;font-size:15px;font-weight:600;color:var(--mute);cursor:pointer;white-space:nowrap}
+.tab[aria-selected="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.arrow{flex:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.arrow:disabled{opacity:.3;cursor:default}
+.desc{flex:none;margin:0;padding:0 16px 10px;text-align:center;font-size:15px;color:var(--mute)}
+.stage{flex:1;min-height:0;display:flex;justify-content:center;align-items:flex-start;padding:0 16px 24px;overflow:hidden}
+.phone{width:450px;height:904px;transform-origin:top center;flex:none}
+.phone iframe{width:450px;height:904px;border:0;display:block;background:transparent}
+.count{font-size:14px;color:var(--mute);min-width:44px;text-align:center}
+footer{flex:none;display:flex;justify-content:flex-start;padding:0 24px 16px}
+footer img{height:20px;width:auto;display:block;opacity:.9}
+</style>
+</head>
+<body>
+<header>
+  <h1>SunWay · טבלת מידות במובייל</h1>
+  <p class="sub">כל מסך עובד: ס״מ או אינץ׳, היקף או רוחב, החלקה בין התמונות, לחיצה על התמונה להגדלה, וגלילה בטבלה.</p>
+</header>
+<nav aria-label="בחירת אופציה">
+  <button type="button" class="arrow" id="prev" aria-label="לאופציה הקודמת"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <div class="tabs" role="tablist"><button type="button" class="tab" role="tab" data-i="0" aria-selected="false">#1</button><button type="button" class="tab" role="tab" data-i="1" aria-selected="false">#2</button><button type="button" class="tab" role="tab" data-i="2" aria-selected="false">#3</button><button type="button" class="tab" role="tab" data-i="3" aria-selected="false">#1 · טבלה גדולה</button></div>
+  <button type="button" class="arrow" id="next" aria-label="לאופציה הבאה"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</nav>
+<p class="desc" id="desc"></p>
+<div class="stage" id="stage"><div class="phone" id="phone"><iframe id="frame" title="טבלת מידות"></iframe></div></div>
+<footer><img src="img/webinside-logo.svg" alt="webinside" width="104" height="20"></footer>
+<script>
+var OPTS=[{"src": "option-1.html", "title": "#1", "desc": "חולצות שחייה לנשים"}, {"src": "option-2.html", "title": "#2", "desc": "חולצות שחייה לנשים"}, {"src": "option-3.html", "title": "#3", "desc": "חולצות שחייה לנשים"}, {"src": "option-1-large-table.html", "title": "#1 · טבלה גדולה", "desc": "טייץ חצאית לבגד ים צנוע · 6 מידות, עם גלילה לצדדים"}];
+var cur=0, tabs=[].slice.call(document.querySelectorAll('.tab'));
+function show(i){
+  cur=Math.max(0,Math.min(OPTS.length-1,i));
+  var o=OPTS[cur];
+  document.getElementById('frame').src=o.src;
+  document.getElementById('frame').title='טבלת מידות '+o.title;
+  document.getElementById('desc').textContent=o.desc;
+  tabs.forEach(function(t,k){t.setAttribute('aria-selected',String(k===cur));});
+  document.getElementById('prev').disabled=cur===0;
+  document.getElementById('next').disabled=cur===OPTS.length-1;
+  history.replaceState(null,'','#'+(cur+1));
+  tabs[cur].scrollIntoView({block:'nearest',inline:'nearest'});
+}
+tabs.forEach(function(t){t.addEventListener('click',function(){show(+t.dataset.i);});});
+document.getElementById('prev').addEventListener('click',function(){show(cur-1);});
+document.getElementById('next').addEventListener('click',function(){show(cur+1);});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')show(cur-1);if(e.key==='ArrowLeft')show(cur+1);});
+function fit(){
+  var st=document.getElementById('stage'),ph=document.getElementById('phone');
+  var s=Math.min(1,(st.clientWidth-32)/450,(st.clientHeight-24)/904);
+  ph.style.transform=s<1?'scale('+s+')':'';
+  ph.style.margin=s<1?'0 '+((450*s-450)/2)+'px '+(904*s-904)+'px':'0';
+}
+addEventListener('resize',fit);
+var h=parseInt(location.hash.slice(1),10);show(h>=1&&h<=OPTS.length?h-1:0);fit();
+</script>
+</body>
+</html>

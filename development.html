@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>טבלת מידות חדשה – איך זה יעבוד</title>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f4f4;color:#111;font:17px/1.65 Assistant,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:48px 24px 64px}
+.sheet{background:#fff;border-radius:16px;padding:48px 56px}
+h1{margin:0;font-size:34px;line-height:1.15}
+.sub{margin:8px 0 0;color:#6b7280;font-size:15px}
+h2{margin:44px 0 12px;font-size:22px;line-height:1.3}
+p{margin:0 0 10px}
+.lead{font-size:19px;margin-top:24px}
+.shots{display:grid;grid-template-columns:3fr 1fr;gap:20px;align-items:end;margin:20px 0 6px}
+.shots figure{margin:0}
+.shots img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #e5e5e5}
+.shots figcaption{margin-top:8px;font-size:14px;color:#6b7280;text-align:center}
+ul,ol{margin:0 0 10px;padding-right:22px}
+li{margin-bottom:6px}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:16px}
+th,td{text-align:right;vertical-align:top;padding:10px 12px;border-bottom:1px solid #ececec}
+thead th{background:#f1f1f1;font-weight:600;font-size:15px}
+td:first-child{font-weight:600;white-space:nowrap;width:30%}
+.ok{margin-top:44px;padding:20px 24px;border-radius:12px;border:1px solid #111}
+.box{margin:14px 0;padding:16px 20px;border-radius:12px;background:#f4f4f4}
+footer{margin-top:28px;display:flex;justify-content:center}
+footer img{height:28px}
+@media(max-width:700px){.sheet{padding:28px 20px}.shots{grid-template-columns:1fr}h1{font-size:28px}td:first-child{white-space:normal}}
+@media print{body{background:#fff}main{padding:0}.sheet{padding:0}}
+</style>
+</head>
+<body>
+<main>
+<div class="sheet">
+
+<h1>טבלת מידות חדשה באתר</h1>
+<p class="sub">SunWay · מה ישתנה ואיך עובדים עם זה · לאישור · 8.12.2026</p>
+
+<p class="lead">לכל סוג בגד תהיה טבלת מידות אחת, שבונים פעם אחת בממשק הניהול ומחברים לכל המוצרים שלו. הגולש/ת באתר יכול/ה לעבור בין היקף לרוחב ובין ס״מ לאינץ׳, והטבלה מתעדכנת מיד.</p>
+
+<h2>מה הגולש/ת באתר רואה</h2>
+<p>אותו חלון בדיוק במחשב ובטלפון, לפי אופציה 7 שבחרת: פס מוצר עם תמונה.</p>
+
+<div class="shots">
+  <figure><img src="img/doc-desktop.png" alt="חלון טבלת המידות במחשב"><figcaption>במחשב</figcaption></figure>
+  <figure><img src="img/doc-mobile.png" alt="חלון טבלת המידות בטלפון"><figcaption>בטלפון</figcaption></figure>
+</div>
+
+<p>הכפתור "לטבלת מידות" נשאר במקום שלו בדף המוצר. לחיצה עליו פותחת את החלון, ובו מלמעלה למטה:</p>
+<ol>
+  <li>הכותרת "טבלת מידות" וכפתור סגירה</li>
+  <li>פס עם תמונה קטנה ושם המוצר, שנלקחים לבד מהמוצר</li>
+  <li>הכפתורים ס״מ / אינץ׳ והיקף הבגד / רוחב הבגד</li>
+  <li>טקסט מעל הטבלה</li>
+  <li>הטבלה</li>
+  <li>טקסט מתחת לטבלה</li>
+  <li>"איפה מודדים?" עם תמונת מדידה, שאפשר להגדיל בלחיצה</li>
+  <li>כפתור "חזרה למוצר"</li>
+</ol>
+
+<table>
+  <tbody>
+    <tr><td>ברירת מחדל</td><td>היקף הבגד בס״מ, בכל פתיחה ובכל מוצר</td></tr>
+    <tr><td>בגלילה</td><td>הכפתורים נשארים למעלה, ופס המוצר נגלל עם התוכן</td></tr>
+    <tr><td>טבלה רחבה בטלפון</td><td>נגללת לצדדים, ועמודת המידה נשארת קבועה</td></tr>
+    <tr><td>במחשב</td><td>החלון באמצע המסך, ברוחב קבוע לכל המוצרים. רואים את כל הטבלה בלי גלילה לצדדים</td></tr>
+    <tr><td>טבלה בלי רוחב</td><td>למשל כובע עם היקף ראש. הכפתורים היקף / רוחב לא מוצגים, ונשארים רק ס״מ / אינץ׳</td></tr>
+    <tr><td>סגירת החלון</td><td>בכפתור הסגירה או ב"חזרה למוצר". במחשב גם במקש Esc או בלחיצה מחוץ לחלון</td></tr>
+    <tr><td>מוצר בלי טבלה חדשה</td><td>ממשיך להציג את החלון של היום, עד שמחברים לו טבלה</td></tr>
+    <tr><td>אתר באנגלית</td><td>אותה טבלה ואותם מספרים, עם טקסטים באנגלית. הכפתורים והטבלה בכיוון של אנגלית</td></tr>
+  </tbody>
+</table>
+
+<h2>מה משתנה בממשק הניהול</h2>
+<p>שני מקומות חדשים, ושום דבר אחר בממשק לא משתנה.</p>
+
+<p><b>1. מסך "טבלאות מידות", תחת מוצרים</b></p>
+<p>כאן בונים ועורכים את הטבלאות. תיקון בטבלה מופיע מיד בכל המוצרים שמחוברים אליה.</p>
+<table>
+  <thead><tr><th>שדה</th><th>מה כותבים בו</th></tr></thead>
+  <tbody>
+    <tr><td>שם פנימי</td><td>לזיהוי ברשימה בלבד, הגולש/ת באתר לא רואה אותו. למשל "נשים · חולצות בגד ים"</td></tr>
+    <tr><td>טקסט מעל ומתחת</td><td>בעברית ובאנגלית. מוצג בכל המוצרים של הטבלה, אלא אם כתבו במוצר טקסט אחר</td></tr>
+    <tr><td>עמודות</td><td>לכל עמודה: אות, שם בעברית, שם באנגלית וסוג המדידה (רוחב, אורך או היקף)</td></tr>
+    <tr><td>מידות</td><td>שורה לכל מידה, עם המספרים בס״מ כמו באקסל מהמתפרה. אפשר לתקן כל תא בכל זמן</td></tr>
+    <tr><td>תמונת מדידה</td><td>תמונה אחת לטבלה, עם הסימונים A, B, C וכו׳</td></tr>
+    <tr><td>תצוגה מקדימה</td><td>הטבלה כמו שהגולש/ת באתר רואה אותה, לבדיקה לפני שמחברים מוצרים</td></tr>
+  </tbody>
+</table>
+
+<p><b>2. תיבה חדשה בעריכת מוצר</b></p>
+<table>
+  <tbody>
+    <tr><td>טבלת מידות</td><td>בוחרים מרשימה את הטבלה של המוצר, או "ללא"</td></tr>
+    <tr><td>טקסט מעל ומתחת</td><td>לא חובה. רק אם המוצר הזה צריך טקסט שונה מזה של הטבלה</td></tr>
+  </tbody>
+</table>
+<p>הטבלה שנבחרה עוברת לבד גם לגרסה האנגלית של המוצר.</p>
+
+<h2>איך עובדים עם זה</h2>
+<p><b>כשמגיע בגד חדש מסוג שאין לו טבלה</b></p>
+<ol>
+  <li>במסך "טבלאות מידות" יוצרים טבלה חדשה, עם שם וטקסטים בעברית ובאנגלית</li>
+  <li>מגדירים עמודות: אות, שם וסוג המדידה</li>
+  <li>מקלידים את המידות בס״מ, לפי האקסל מהמתפרה</li>
+  <li>מעלים תמונת מדידה ובודקים בתצוגה המקדימה</li>
+  <li>נכנסים לכל מוצר מהסוג הזה ובוחרים בו את הטבלה</li>
+</ol>
+<p><b>כשמגיע בגד חדש מסוג שכבר יש לו טבלה</b></p>
+<p>נכנסים למוצר ובוחרים את הטבלה הקיימת. זה הכול.</p>
+<p><b>כשצריך לתקן מידה</b></p>
+<p>מתקנים את התא בטבלה, והתיקון מופיע מיד בכל המוצרים שלה.</p>
+
+<h2>איך האתר מחשב את המספרים</h2>
+<p>מקלידים רק את המספרים בס״מ, כמו שהגיעו מהמתפרה. את כל השאר האתר מחשב לבד בזמן התצוגה.</p>
+<ul>
+  <li>עמודה מסוג רוחב מוכפלת ב-2 כשבוחרים היקף</li>
+  <li>עמודה מסוג אורך או היקף לא משתנה בין היקף לרוחב</li>
+  <li>באינץ׳ כל מספר מחולק ב-2.54 ומעוגל לספרה אחת אחרי הנקודה</li>
+</ul>
+<div class="box">לדוגמה, מידה M בחזה, 48.5 ס״מ באקסל: היקף 97 ס״מ, רוחב 48.5 ס״מ, היקף 38.2 אינץ׳, רוחב 19.1 אינץ׳</div>
+
+<div class="ok">
+  <p style="margin:0 0 4px"><b>שאלה פתוחה: הזנת התוכן הראשוני</b></p>
+  <p style="margin:0">הטבלאות של הבגדים שכבר באתר, הטקסטים מעל ומתחת לטבלה ותמונות המדידה. צריך לסגור מי מזין אותם ומתי</p>
+</div>
+
+</div>
+<footer><img src="img/webinside-logo.svg" alt="webinside"></footer>
+</main>
+</body>
+</html>

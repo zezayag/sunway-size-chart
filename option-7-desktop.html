@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="he">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SunWay · טבלת מידות · #7 · מחשב</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.t{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.t th,.t td{height:44px;padding:0 6px;text-align:center;white-space:nowrap;font-size:14px;font-weight:400;color:#111;background:#fff;border-bottom:1px solid #f0f0f0}
+.t tbody tr:last-child>*{border-bottom:0}
+.t thead th{height:40px;font-size:13px;font-weight:600;color:#161616;background:#e0e0e0;border-bottom:0}
+.t tbody th{font-weight:600}
+.t tbody th,.t thead th:first-child{text-align:right;padding-right:12px}
+.tw{margin-top:14px;border-radius:10px;overflow:hidden;border:1px solid #ececec}
+.tg{min-height:36px;padding:0 14px;margin:0;border:0;border-radius:8px;font-family:inherit;font-size:13px;cursor:pointer;display:flex;align-items:center;transition:background-color 150ms,color 150ms}
+.grp{display:flex;padding:3px;border-radius:10px;background:#f4f4f4}
+.tw.wide{overflow-x:auto;overscroll-behavior-x:contain}
+.wide .t{width:max-content;min-width:100%}
+.wide .t th,.wide .t td{padding:0 12px}
+.wide .t tr>:first-child{position:sticky;right:0;z-index:1;box-shadow:-1px 0 0 #e6e6e6}
+.wide .t tbody tr>:first-child{background:#fff}
+.wide .t thead tr>:first-child{background:#e0e0e0}
+.bar{display:block;border-radius:4px;background:#e5e5e5}
+</style>
+
+<style>html,body{margin:0;background:transparent}</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+var TEMPLATE="\n<div style=\"width: 1440px; height: 900px; box-sizing: border-box; display: flex; flex-direction: column; background: #dee1e6; font-family: Assistant, Arial, sans-serif; overflow: hidden\">\n\n  <div dir=\"ltr\" aria-hidden=\"true\" style=\"flex: none; height: 40px; display: flex; align-items: flex-end; gap: 8px; padding: 0 12px\">\n    <span style=\"display: flex; gap: 8px; align-self: center; margin-right: 8px\"><i style=\"width: 12px; height: 12px; border-radius: 50%; background: #ff5f57\"></i><i style=\"width: 12px; height: 12px; border-radius: 50%; background: #febc2e\"></i><i style=\"width: 12px; height: 12px; border-radius: 50%; background: #28c840\"></i></span>\n    <div style=\"height: 32px; width: 240px; display: flex; align-items: center; padding: 0 12px; border-radius: 10px 10px 0 0; background: #ffffff; color: #202124; font-family: Roboto, Arial, sans-serif; font-size: 12px\">טייץ חצאית לבגד ים צנוע – SunWay</div>\n  </div>\n  <div dir=\"ltr\" aria-hidden=\"true\" style=\"flex: none; height: 40px; display: flex; align-items: center; gap: 14px; padding: 0 14px; background: #ffffff; border-bottom: 1px solid #e8eaed; color: #5f6368\">\n    <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M15 5l-7 7 7 7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg>\n    <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" opacity=\"0.4\"><path d=\"M9 5l7 7-7 7\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg>\n    <div style=\"flex: 1; height: 30px; display: flex; align-items: center; gap: 8px; padding: 0 14px; border-radius: 15px; background: #f1f3f4; color: #202124; font-family: Roboto, Arial, sans-serif; font-size: 14px\">\n      <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\"><rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\" stroke=\"#5f6368\" stroke-width=\"2\"></rect><path d=\"M8 10V7a4 4 0 0 1 8 0v3\" stroke=\"#5f6368\" stroke-width=\"2\"></path></svg>\n      <span>uvsunway.com</span>\n    </div>\n  </div>\n\n  <div dir=\"rtl\" style=\"position: relative; flex: 1; min-height: 0; background: #ffffff; overflow: hidden\">\n    <div aria-hidden=\"true\" style=\"height: 72px; display: flex; align-items: center; justify-content: space-between; padding: 0 64px; border-bottom: 1px solid #eeeeee\">\n      <span style=\"font-size: 26px; font-weight: 700; letter-spacing: 1px; color: #111\">SunWay</span>\n      <span style=\"display: flex; gap: 28px\"><i class=\"bar\" style=\"width: 64px; height: 10px\"></i><i class=\"bar\" style=\"width: 52px; height: 10px\"></i><i class=\"bar\" style=\"width: 70px; height: 10px\"></i><i class=\"bar\" style=\"width: 48px; height: 10px\"></i><i class=\"bar\" style=\"width: 60px; height: 10px\"></i></span>\n      <span style=\"display: flex; gap: 16px\"><i class=\"bar\" style=\"width: 22px; height: 22px; border-radius: 50%\"></i><i class=\"bar\" style=\"width: 22px; height: 22px; border-radius: 50%\"></i></span>\n    </div>\n    <div aria-hidden=\"true\" style=\"display: flex; gap: 64px; padding: 40px 64px\">\n      <div style=\"flex: none; width: 560px; height: 640px; display: grid; place-items: center; border-radius: 8px; background: #f6f6f6\"><img src=\"img/legging-skirt.png\" alt=\"\" style=\"height: 520px; width: auto; mix-blend-mode: multiply\"></div>\n      <div style=\"flex: 1; padding-top: 12px\">\n        <p style=\"margin: 0; font-size: 30px; font-weight: 700; color: #111\">טייץ חצאית לבגד ים צנוע</p>\n        <i class=\"bar\" style=\"width: 110px; height: 18px; margin-top: 18px\"></i>\n        <i class=\"bar\" style=\"width: 420px; height: 10px; margin-top: 30px\"></i>\n        <i class=\"bar\" style=\"width: 380px; height: 10px; margin-top: 12px\"></i>\n        <p style=\"margin: 34px 0 10px; font-size: 15px; font-weight: 600; color: #111\">מידה</p>\n        <span style=\"display: flex; gap: 8px\"><sc-for list=\"{{ sizes }}\" as=\"sz\" hint-placeholder-count=\"9\"><span style=\"min-width: 44px; height: 40px; display: grid; place-items: center; border: 1px solid #d4d4d4; border-radius: 6px; font-size: 14px; color: #111\">{{ sz }}</span></sc-for></span>\n        <p style=\"margin: 14px 0 0; font-size: 14px; color: #111; text-decoration: underline\">לטבלת מידות</p>\n        <i class=\"bar\" style=\"width: 420px; height: 52px; margin-top: 30px; border-radius: 6px\"></i>\n      </div>\n    </div>\n\n    <div style=\"position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.5)\">\n      <div role=\"dialog\" aria-modal=\"true\" aria-label=\"טבלת מידות\" style=\"width: 620px; height: 740px; display: flex; flex-direction: column; background: #ffffff; color: #111111; border-radius: 16px; overflow: hidden; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28)\">\n        <div style=\"flex: none; display: flex; align-items: center; justify-content: space-between; padding: 16px 24px 8px 24px\">\n          <h1 style=\"margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; color: #111\">טבלת מידות</h1>\n          <button type=\"button\" aria-label=\"סגירה\" style=\"width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: 50%; background: #f4f4f4; color: #111; cursor: pointer\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 18 18\" fill=\"none\" aria-hidden=\"true\"><path d=\"M2 2l14 14M16 2L2 16\" stroke=\"currentColor\" stroke-width=\"1.6\"></path></svg></button>\n        </div>\n        <div id=\"DesktopStrip-scroll\" style=\"flex: 1; overflow-y: auto; position: relative\">\n          <div style=\"padding: 0 24px 28px\">\n            <div style=\"margin: 0 0 8px; display: flex; align-items: center; gap: 12px; padding: 8px 12px 8px 8px; border-radius: 12px; background: #f4f4f4\">\n              <div style=\"flex: none; width: 44px; height: 44px; border-radius: 8px; background: #fff; display: grid; place-items: center; overflow: hidden\"><img src=\"img/legging-skirt.png\" alt=\"\" style=\"height: 40px; width: auto; mix-blend-mode: multiply\"></div>\n              <p style=\"margin: 0; font-size: 15px; line-height: 1.35; font-weight: 700; color: #111\">טייץ חצאית לבגד ים צנוע</p>\n            </div>\n            <div id=\"DesktopStrip-anchor\" aria-hidden=\"true\" style=\"height: 0\"></div>\n            <div style=\"position: sticky; top: 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 -24px; padding: 8px 24px 10px; background: #ffffff; box-shadow: inset 0 1px 0 #f0f0f0, 0 1px 0 #f0f0f0\">\n              <div role=\"group\" aria-label=\"ס״מ או אינץ׳\" class=\"grp\"><button type=\"button\" class=\"tg\" aria-pressed=\"{{ cmPressed }}\" onClick=\"{{ toCm }}\" style=\"background: {{ cmBg }}; color: {{ cmFg }}; font-weight: {{ cmW }}\">ס״מ</button><button type=\"button\" class=\"tg\" aria-pressed=\"{{ inPressed }}\" onClick=\"{{ toIn }}\" style=\"background: {{ inBg }}; color: {{ inFg }}; font-weight: {{ inW }}\">אינץ׳</button></div>\n              <div role=\"group\" aria-label=\"היקף או רוחב\" class=\"grp\"><button type=\"button\" class=\"tg\" aria-pressed=\"{{ circPressed }}\" onClick=\"{{ toCirc }}\" style=\"background: {{ circBg }}; color: {{ circFg }}; font-weight: {{ circW }}\">היקף הבגד</button><button type=\"button\" class=\"tg\" aria-pressed=\"{{ widthPressed }}\" onClick=\"{{ toWidth }}\" style=\"background: {{ widthBg }}; color: {{ widthFg }}; font-weight: {{ widthW }}\">רוחב הבגד</button></div>\n            </div>\n\n            <p style=\"margin: 14px 0 0; font-size: 14px; line-height: 1.6; color: #4b5563\">המידות מתייחסות לטייץ חצאית ללא מתיחה.</p>\n\n            <div class=\"tw wide\">\n            <table class=\"t\">\n              <thead><tr><th scope=\"col\">מידה</th><th scope=\"col\">A מותן</th><th scope=\"col\">B ירך חצאית</th><th scope=\"col\">C ירך טייץ</th><th scope=\"col\">D אורך טייץ</th><th scope=\"col\">E אורך חצאית</th><th scope=\"col\">F תחתית חצאית</th></tr></thead>\n              <tbody>\n                <sc-for list=\"{{ rows }}\" as=\"row\" hint-placeholder-count=\"9\">\n                  <tr><th scope=\"row\">{{ row.size }}</th><td>{{ row.a }}</td><td>{{ row.b }}</td><td>{{ row.c }}</td><td>{{ row.d }}</td><td>{{ row.e }}</td><td>{{ row.f }}</td></tr>\n                </sc-for>\n              </tbody>\n            </table>\n            </div>\n            <p style=\"margin: 14px 0 0; font-size: 13px; line-height: 1.6; color: #6b7280\">לשחייה מומלץ לבחור את המידה כך שהטייץ יהיה צמוד.</p>\n\n            <h2 style=\"margin: 24px 0 10px; font-size: 16px; font-weight: 600; color: #111\">איפה מודדים?</h2>\n            <div role=\"button\" tabindex=\"0\" aria-label=\"{{ zoomLabel }}\" aria-pressed=\"{{ zoomPressed }}\" onClick=\"{{ toggleZoom }}\" style=\"height: {{ stageH }}px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #f6f6f6; cursor: {{ zoomCursor }}; overflow: hidden; transition: height 280ms cubic-bezier(.2,.8,.2,1)\">\n              <svg viewBox=\"0 0 300 330\" role=\"img\" aria-label=\"איור מדידה של טייץ חצאית\" style=\"height: {{ imgH }}px; width: auto; transition: height 280ms cubic-bezier(.2,.8,.2,1)\"><defs><marker id=\"DesktopStripah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 1L9 5L0 9z\" fill=\"#000\"></path></marker></defs><path d=\"M88 150 L148 150 L142 304 L100 304 Z M152 150 L212 150 L200 304 L158 304 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1\" stroke-linejoin=\"round\"></path><path d=\"M96 46 L204 46 L236 176 L64 176 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1\" stroke-linejoin=\"round\"></path><rect x=\"96\" y=\"26\" width=\"108\" height=\"20\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1\"></rect><line x1=\"100\" y1=\"36\" x2=\"200\" y2=\"36\" stroke=\"#000\" stroke-width=\"1\" marker-start=\"url(#DesktopStripah)\" marker-end=\"url(#DesktopStripah)\"></line><text x=\"150\" y=\"20\" text-anchor=\"middle\" font-family=\"Assistant, Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#000\">A</text><line x1=\"88\" y1=\"98\" x2=\"212\" y2=\"98\" stroke=\"#000\" stroke-width=\"1\" marker-start=\"url(#DesktopStripah)\" marker-end=\"url(#DesktopStripah)\"></line><text x=\"150\" y=\"92\" text-anchor=\"middle\" font-family=\"Assistant, Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#000\">B</text><line x1=\"92\" y1=\"166\" x2=\"208\" y2=\"166\" stroke=\"#000\" stroke-width=\"1\" marker-start=\"url(#DesktopStripah)\" marker-end=\"url(#DesktopStripah)\"></line><text x=\"150\" y=\"160\" text-anchor=\"middle\" font-family=\"Assistant, Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#000\">C</text><line x1=\"266\" y1=\"48\" x2=\"266\" y2=\"302\" stroke=\"#000\" stroke-width=\"1\" marker-start=\"url(#DesktopStripah)\" marker-end=\"url(#DesktopStripah)\"></line><text x=\"276\" y=\"180\" text-anchor=\"start\" font-family=\"Assistant, Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#000\">D</text><line x1=\"34\" y1=\"48\" x2=\"34\" y2=\"174\" stroke=\"#000\" stroke-width=\"1\" marker-start=\"url(#DesktopStripah)\" marker-end=\"url(#DesktopStripah)\"></line><text x=\"24\" y=\"116\" text-anchor=\"end\" font-family=\"Assistant, Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#000\">E</text><line x1=\"66\" y1=\"190\" x2=\"234\" y2=\"190\" stroke=\"#000\" stroke-width=\"1\" marker-start=\"url(#DesktopStripah)\" marker-end=\"url(#DesktopStripah)\"></line><text x=\"150\" y=\"206\" text-anchor=\"middle\" font-family=\"Assistant, Arial\" font-size=\"13\" font-weight=\"600\" fill=\"#000\">F</text></svg>\n            </div>\n            <p style=\"margin: 8px 0 0; font-size: 12px; color: #6b7280; text-align: center\">לחיצה על התמונה מגדילה אותה</p>\n          </div>\n        </div>\n\n        <div style=\"flex: none; padding: 12px 24px 16px; background: #ffffff; box-shadow: 0 -1px 0 #f0f0f0\">\n          <button type=\"button\" style=\"width: 100%; height: 48px; border: 0; border-radius: 12px; background: #111111; color: #ffffff; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer\">חזרה למוצר</button>\n        </div>\n      </div>\n    </div>\n  </div>\n</div>\n";
+
+(function(){
+  function get(o,p){return p.split('.').reduce(function(a,k){return a==null?a:a[k];},o);}
+  function fill(t,ctx){
+    t=t.replace(/<sc-for list="\{\{ (\S+) \}\}" as="(\w+)"[^>]*>([\s\S]*?)<\/sc-for>/g,function(m,l,as,inner){return (get(ctx,l)||[]).map(function(it){var c=Object.assign({},ctx);c[as]=it;return fill(inner,c);}).join('');});
+    t=t.replace(/<sc-if value="\{\{ (\S+) \}\}"[^>]*>([\s\S]*?)<\/sc-if>/g,function(m,v,inner){return get(ctx,v)?fill(inner,ctx):'';});
+    t=t.replace(/ onClick="\{\{ (\S+) \}\}"/g,' data-on="$1"');
+    return t.replace(/\{\{ (\S+) \}\}/g,function(m,p){var v=get(ctx,p);return v==null?'':String(v);});
+  }
+  function patch(a,b){
+    if(a.nodeType!==b.nodeType||a.nodeName!==b.nodeName){a.replaceWith(b.cloneNode(true));return;}
+    if(a.nodeType===3){if(a.nodeValue!==b.nodeValue)a.nodeValue=b.nodeValue;return;}
+    if(a.nodeType!==1)return;
+    for(var i=0;i<b.attributes.length;i++){var at=b.attributes[i];if(a.getAttribute(at.name)!==at.value)a.setAttribute(at.name,at.value);}
+    for(var j=a.attributes.length-1;j>=0;j--){var n=a.attributes[j].name;if(n.indexOf('data-bound')===0)continue;if(!b.hasAttribute(n))a.removeAttribute(n);}
+    var ac=a.childNodes,bc=b.childNodes;
+    if(ac.length!==bc.length){a.innerHTML=b.innerHTML;return;}
+    for(var k=0;k<bc.length;k++)patch(ac[k],bc[k]);
+  }
+  var app=document.getElementById('app'),comp,vals,queued=false,first=true;
+  window.DCLogic=function(props){this.props=props||{};this.state={};};
+  DCLogic.prototype.setState=function(o){Object.assign(this.state,o);if(!queued){queued=true;Promise.resolve().then(render);}};
+  function render(){queued=false;vals=comp.renderVals();var html=fill(TEMPLATE,vals);
+    if(first){app.innerHTML=html;first=false;return;}
+    var tmp=document.createElement('div');tmp.innerHTML=html;patch(app,tmp);}
+  app.addEventListener('click',function(e){var el=e.target.closest('[data-on]');if(el&&vals&&typeof vals[el.dataset.on]==='function')vals[el.dataset.on]();});
+  app.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.matches('[role=button][data-on]')){e.preventDefault();vals[e.target.dataset.on]();}});
+  window.__start=function(C){comp=new C({});render();};
+})();
+
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { mode: 'circ', unit: 'cm', zoom: false };
+  }
+  renderVals() {
+    var s = this.state;
+    var data = [["XS", 32, 44.5, 38, 56.5, 39, 45], ["S", 34, 46.5, 40, 58.5, 41, 47], ["M", 36, 48.5, 42, 60.5, 43, 49], ["L", 38, 50.5, 44, 62.5, 45, 51], ["XL", 40, 52.5, 46, 64.5, 47, 53], ["XXL", 42, 54.5, 48, 66.5, 49, 55], ["3XL", 44, 56.5, 50, 68.5, 51, 57], ["4XL", 48, 60.5, 52, 70.5, 52, 61], ["5XL", 52, 64.5, 54, 72.5, 53, 65]];
+    var types = ["width", "width", "width", "length", "length", "width"];
+    function val(v, type) {
+      var b = (type === 'width' && s.mode === 'circ') ? v * 2 : v;
+      return s.unit === 'in' ? (b / 2.54).toFixed(1) : String(Number(b.toFixed(2)));
+    }
+    var rows = data.map(function (r) { return { size: r[0], a: val(r[1], types[0]), b: val(r[2], types[1]), c: val(r[3], types[2]), d: val(r[4], types[3]), e: val(r[5], types[4]), f: val(r[6], types[5]) }; });
+    var jump = function () {
+      requestAnimationFrame(function () {
+        var sc = document.getElementById('DesktopStrip-scroll'), a = document.getElementById('DesktopStrip-anchor');
+        if (sc && a && sc.scrollTop > a.offsetTop) sc.scrollTo({ top: a.offsetTop, behavior: 'smooth' });
+      });
+    };
+    var bg = function (yes) { return yes ? '#161616' : 'transparent'; };
+    var fg = function (yes) { return yes ? '#ffffff' : '#6b7280'; };
+    var w = function (yes) { return yes ? '600' : '500'; };
+    return {
+      rows: rows,
+      sizes: data.map(function (r) { return r[0]; }),
+      stageH: s.zoom ? 440 : 280, imgH: s.zoom ? 420 : 260,
+      zoomPressed: String(!!s.zoom), zoomCursor: s.zoom ? 'zoom-out' : 'zoom-in',
+      zoomLabel: s.zoom ? 'הקטנת התמונה' : 'הגדלת התמונה',
+      toggleZoom: () => this.setState({ zoom: !s.zoom }),
+      circPressed: String(s.mode === 'circ'), widthPressed: String(s.mode === 'width'),
+      cmPressed: String(s.unit === 'cm'), inPressed: String(s.unit === 'in'),
+      circBg: bg(s.mode === 'circ'), circFg: fg(s.mode === 'circ'), circW: w(s.mode === 'circ'),
+      widthBg: bg(s.mode === 'width'), widthFg: fg(s.mode === 'width'), widthW: w(s.mode === 'width'),
+      cmBg: bg(s.unit === 'cm'), cmFg: fg(s.unit === 'cm'), cmW: w(s.unit === 'cm'),
+      inBg: bg(s.unit === 'in'), inFg: fg(s.unit === 'in'), inW: w(s.unit === 'in'),
+      toCirc: () => { this.setState({ mode: 'circ' }); jump(); }, toWidth: () => { this.setState({ mode: 'width' }); jump(); },
+      toCm: () => { this.setState({ unit: 'cm' }); jump(); }, toIn: () => { this.setState({ unit: 'in' }); jump(); }
+    };
+  }
+}
+
+__start(Component);
+</script>
+</body>
+</html>

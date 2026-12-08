@@ -11,36 +11,41 @@
 *{box-sizing:border-box}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Assistant,Arial,sans-serif}
-.wrap{display:grid;grid-template-columns:1fr 1fr;height:100vh}
-.info{background:var(--panel);padding:56px 56px 32px;display:flex;flex-direction:column;overflow-y:auto;border-left:1px solid var(--line)}
-h1{margin:0;font-size:32px;line-height:1.2;font-weight:700}
-.sub{margin:12px 0 0;font-size:17px;line-height:1.6;color:var(--mute);max-width:520px}
-.label{margin:36px 0 12px;font-size:14px;font-weight:600;color:var(--mute)}
-ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;max-width:520px}
-.opt{width:100%;display:flex;align-items:flex-start;gap:16px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;text-align:right;cursor:pointer;color:var(--ink);transition:border-color .15s,background-color .15s}
-.opt:hover{border-color:#999}
-.opt[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
-.num{flex:none;min-width:128px;font-size:18px;font-weight:700}
-.txt{font-size:15px;line-height:1.5;color:var(--mute)}
-.nav{display:flex;align-items:center;gap:12px;margin-top:20px}
-.arrow{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;cursor:pointer}
-.arrow:disabled{opacity:.3;cursor:default}
-.pos{font-size:15px;color:var(--mute)}
-.how{margin:28px 0 0;padding:0;list-style:none;font-size:15px;line-height:1.9;color:var(--mute);max-width:520px}
-.how li::before{content:"·";margin-left:8px;color:var(--ink)}
-.foot{margin-top:auto;padding-top:32px;display:flex;justify-content:flex-start}
+.wrap{display:grid;grid-template-columns:460px 1fr;height:100vh}
+.info{background:var(--panel);padding:48px 44px 28px;display:flex;flex-direction:column;overflow-y:auto;border-left:1px solid var(--line)}
+h1{margin:0;font-size:30px;line-height:1.2;font-weight:700}
+.sub{margin:10px 0 0;font-size:16px;line-height:1.6;color:var(--mute)}
+.chosen{margin-top:28px;padding:20px;border-radius:14px;border:1px solid var(--line);background:#fff}
+.chosen[data-on="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.tag{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;font-weight:600}
+.chosen h2{margin:10px 0 14px;font-size:22px;line-height:1.3}
+.seg{display:flex;padding:3px;border-radius:10px;background:#f1f1f1}
+.seg button{flex:1;height:40px;border:0;border-radius:8px;background:transparent;color:var(--mute);font:inherit;font-size:15px;font-weight:600;cursor:pointer;transition:background-color .15s,color .15s}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.doc{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;border-radius:14px;background:#f4f4f4;color:var(--ink);text-decoration:none;font-size:16px;font-weight:600;transition:background-color .15s}
+.doc:hover{background:#eaeaea}
+.doc small{display:block;font-size:14px;font-weight:400;color:var(--mute)}
+.label{margin:32px 0 10px;font-size:14px;font-weight:600;color:var(--mute)}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mini{width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit;font-size:13px;line-height:1.4;text-align:right;color:var(--mute);cursor:pointer;transition:border-color .15s}
+.mini b{color:var(--ink);margin-left:4px}
+.mini:hover{border-color:#999}
+.mini[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.note{margin:8px 0 0;font-size:13px;color:var(--mute)}
+.foot{margin-top:auto;padding-top:28px}
 .foot img{height:20px;width:auto;display:block;opacity:.9}
-.stage{display:flex;align-items:center;justify-content:center;padding:24px;overflow:hidden}
-.phone{width:450px;height:904px;flex:none;transform-origin:center center}
-.phone iframe{width:450px;height:904px;border:0;display:block;background:transparent}
+.stage{position:relative;display:flex;align-items:center;justify-content:center;padding:24px;overflow:hidden}
+.cap{position:absolute;top:16px;right:24px;margin:0;font-size:14px;font-weight:600;color:var(--mute)}
+.dev{flex:none;transform-origin:center center}
+.dev iframe{border:0;display:block;background:transparent}
+.dev.desk iframe{border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.12)}
 @media (max-width:900px){
   .wrap{grid-template-columns:1fr;height:auto}
   .info{padding:28px 20px 8px;border-left:0}
   h1{font-size:26px}
-  .how{display:none}
-  .num{min-width:110px;font-size:16px}
-  .stage{padding:16px 16px 8px;align-items:flex-start}
-  .phone{transform-origin:top center}
+  .stage{padding:44px 16px 8px;align-items:flex-start}
+  .cap{right:16px}
+  .dev{transform-origin:top center}
   .foot{padding:8px 0 24px}
 }
 </style>
@@ -48,50 +53,62 @@ ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10p
 <body>
 <div class="wrap">
   <section class="info">
-    <h1>SunWay · טבלת מידות במובייל</h1>
-    <p class="sub">כיווני עיצוב לחלון טבלת המידות בעמוד המוצר. בוחרים אופציה, והטלפון מציג אותה. כל מסך עובד כמו באתר.</p>
-    <p class="label">אופציות</p>
-    <ul><li><button type="button" class="opt" data-i="0" aria-pressed="false"><span class="num">#1</span><span class="txt">מינימלי, מתגים כטקסט</span></button></li><li><button type="button" class="opt" data-i="1" aria-pressed="false"><span class="num">#2</span><span class="txt">קופסאות עם קווים חדים</span></button></li><li><button type="button" class="opt" data-i="2" aria-pressed="false"><span class="num">#3</span><span class="txt">לשוניות רכות ומעוגלות</span></button></li><li><button type="button" class="opt" data-i="3" aria-pressed="false"><span class="num">#4</span><span class="txt">לשוניות רכות, בחירה כהה</span></button></li><li><button type="button" class="opt" data-i="4" aria-pressed="false"><span class="num">#5</span><span class="txt">מינימלי, עם גלילה לצדדים</span></button></li><li><button type="button" class="opt" data-i="5" aria-pressed="false"><span class="num">#6</span><span class="txt">לשוניות רכות, גלילה לצדדים</span></button></li><li><button type="button" class="opt" data-i="6" aria-pressed="false"><span class="num">#7</span><span class="txt">פס מוצר עם תמונה</span></button></li><li><button type="button" class="opt" data-i="7" aria-pressed="false"><span class="num">#8</span><span class="txt">שם הדגם בתגית</span></button></li></ul>
-    <div class="nav">
-      <button type="button" class="arrow" id="prev" aria-label="לאופציה הקודמת"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <button type="button" class="arrow" id="next" aria-label="לאופציה הבאה"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <span class="pos" id="pos"></span>
+    <h1>SunWay · טבלת מידות</h1>
+    <p class="sub">חלון טבלת המידות בעמוד המוצר. כל מסך עובד כמו באתר: אפשר להחליף בין ס״מ לאינץ׳ ובין היקף לרוחב, לגלול וללחוץ על התמונה להגדלה.</p>
+
+    <div class="chosen" id="chosen">
+      <span class="tag">האופציה שנבחרה</span>
+      <h2>#7 · פס מוצר עם תמונה</h2>
+      <div class="seg" role="group" aria-label="תצוגה">
+        <button type="button" data-v="mobile" aria-pressed="false">טלפון</button>
+        <button type="button" data-v="desktop" aria-pressed="false">מחשב</button>
+      </div>
     </div>
-    <ul class="how" aria-label="מה אפשר לנסות">
-      <li>להחליף בין ס״מ לאינץ׳ ובין היקף לרוחב</li>
-      <li>להחליק בין התמונה לאיור, וללחוץ על התמונה להגדלה</li>
-      <li>לגלול בטבלה, ובטבלה הגדולה גם לצדדים</li>
-    </ul>
-    <div class="foot" id="foot-desktop"><img src="img/webinside-logo.svg" alt="webinside" width="104" height="20"></div>
+
+    <a class="doc" href="development.html?v=202612081225">
+      <span>טבלת מידות חדשה באתר<small>מה ישתנה ואיך עובדים עם זה</small></span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+
+    <p class="label">אופציות שלא נבחרו</p>
+    <ul><li><button type="button" class="mini" data-v="1" aria-pressed="false"><b>#1</b> מינימלי, מתגים כטקסט</button></li><li><button type="button" class="mini" data-v="2" aria-pressed="false"><b>#2</b> קופסאות עם קווים חדים</button></li><li><button type="button" class="mini" data-v="3" aria-pressed="false"><b>#3</b> לשוניות רכות ומעוגלות</button></li><li><button type="button" class="mini" data-v="4" aria-pressed="false"><b>#4</b> לשוניות רכות, בחירה כהה</button></li><li><button type="button" class="mini" data-v="5" aria-pressed="false"><b>#5</b> מינימלי, גלילה לצדדים</button></li><li><button type="button" class="mini" data-v="6" aria-pressed="false"><b>#6</b> לשוניות רכות, גלילה לצדדים</button></li><li><button type="button" class="mini" data-v="8" aria-pressed="false"><b>#8</b> שם הדגם בתגית</button></li></ul>
+    <p class="note">האופציות שלא נבחרו מוצגות בטלפון בלבד</p>
+
+    <div class="foot"><img src="img/webinside-logo.svg" alt="webinside" width="104" height="20"></div>
   </section>
-  <section class="stage" id="stage" aria-label="תצוגת טלפון"><div class="phone" id="phone"><iframe id="frame" title="טבלת מידות"></iframe></div></section>
+  <section class="stage" id="stage" aria-label="תצוגה">
+    <p class="cap" id="cap"></p>
+    <div class="dev" id="dev"><iframe id="frame" title="טבלת מידות"></iframe></div>
+  </section>
 </div>
 <script>
-var OPTS=[{"src": "option-1.html?v=202612070728", "title": "#1"}, {"src": "option-2.html?v=202612070728", "title": "#2"}, {"src": "option-3.html?v=202612070728", "title": "#3"}, {"src": "option-4.html?v=202612070728", "title": "#4"}, {"src": "option-1-large-table.html?v=202612070728", "title": "#5"}, {"src": "option-4-large-table.html?v=202612070728", "title": "#6"}, {"src": "option-4-product-strip.html?v=202612070728", "title": "#7"}, {"src": "option-4-name-tag.html?v=202612070728", "title": "#8"}];
-var cur=0, btns=[].slice.call(document.querySelectorAll('.opt'));
-function show(i){
-  cur=Math.max(0,Math.min(OPTS.length-1,i));
-  var o=OPTS[cur],fr=document.getElementById('frame');
+{
+var VIEWS={"mobile": {"src": "option-4-product-strip.html?v=202612081225", "w": 450, "h": 904, "title": "#7 בטלפון"}, "desktop": {"src": "option-7-desktop.html?v=202612081225", "w": 1440, "h": 900, "title": "#7 במחשב"}, "1": {"src": "option-1.html?v=202612081225", "w": 450, "h": 904, "title": "#1 בטלפון"}, "2": {"src": "option-2.html?v=202612081225", "w": 450, "h": 904, "title": "#2 בטלפון"}, "3": {"src": "option-3.html?v=202612081225", "w": 450, "h": 904, "title": "#3 בטלפון"}, "4": {"src": "option-4.html?v=202612081225", "w": 450, "h": 904, "title": "#4 בטלפון"}, "5": {"src": "option-1-large-table.html?v=202612081225", "w": 450, "h": 904, "title": "#5 בטלפון"}, "6": {"src": "option-4-large-table.html?v=202612081225", "w": 450, "h": 904, "title": "#6 בטלפון"}, "8": {"src": "option-4-name-tag.html?v=202612081225", "w": 450, "h": 904, "title": "#8 בטלפון"}};
+var cur='mobile', ctl=[].slice.call(document.querySelectorAll('[data-v]'));
+function show(v){
+  if(!VIEWS[v])v='mobile';
+  cur=v;var o=VIEWS[v],fr=document.getElementById('frame'),dev=document.getElementById('dev');
+  fr.width=o.w;fr.height=o.h;fr.style.width=o.w+'px';fr.style.height=o.h+'px';
+  dev.style.width=o.w+'px';dev.style.height=o.h+'px';
+  dev.classList.toggle('desk',o.w>800);
   if(fr.getAttribute('src')!==o.src)fr.src=o.src;
   fr.title='טבלת מידות '+o.title;
-  btns.forEach(function(b,k){b.setAttribute('aria-pressed',String(k===cur));});
-  document.getElementById('prev').disabled=cur===0;
-  document.getElementById('next').disabled=cur===OPTS.length-1;
-  document.getElementById('pos').textContent=(cur+1)+' מתוך '+OPTS.length;
-  history.replaceState(null,'','#'+(cur+1));
+  document.getElementById('cap').textContent=o.title;
+  ctl.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.v===v));});
+  document.getElementById('chosen').dataset.on=String(v==='mobile'||v==='desktop');
+  history.replaceState(null,'','#'+v);
+  fit();
 }
-btns.forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i);if(innerWidth<=900)document.getElementById('stage').scrollIntoView({behavior:'smooth'});});});
-document.getElementById('prev').addEventListener('click',function(){show(cur-1);});
-document.getElementById('next').addEventListener('click',function(){show(cur+1);});
-document.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowUp')show(cur-1);if(e.key==='ArrowLeft'||e.key==='ArrowDown')show(cur+1);});
+ctl.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.v);if(innerWidth<=900)document.getElementById('stage').scrollIntoView({behavior:'smooth'});});});
 function fit(){
-  var st=document.getElementById('stage'),ph=document.getElementById('phone'),mob=innerWidth<=900;
-  var s=mob?Math.min(1,(st.clientWidth-32)/450):Math.min(1,(st.clientWidth-48)/450,(st.clientHeight-48)/904);
-  ph.style.transform=s<1?'scale('+s+')':'';
-  ph.style.margin=s<1?(mob?'0 '+((450*s-450)/2)+'px '+(904*s-904)+'px':((904*s-904)/2)+'px '+((450*s-450)/2)+'px'):'0';
+  var st=document.getElementById('stage'),dev=document.getElementById('dev'),o=VIEWS[cur],mob=innerWidth<=900;
+  var s=mob?Math.min(1,(st.clientWidth-32)/o.w):Math.min(1,(st.clientWidth-48)/o.w,(st.clientHeight-80)/o.h);
+  dev.style.transform=s<1?'scale('+s+')':'';
+  dev.style.margin=s<1?(mob?'0 '+((o.w*s-o.w)/2)+'px '+(o.h*s-o.h)+'px':((o.h*s-o.h)/2)+'px '+((o.w*s-o.w)/2)+'px'):'0';
 }
 addEventListener('resize',fit);
-var h=parseInt(location.hash.slice(1),10);show(h>=1&&h<=OPTS.length?h-1:0);fit();
+show(location.hash.slice(1)||'mobile');
+}
 </script>
 </body>
 </html>

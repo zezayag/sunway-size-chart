@@ -25,6 +25,9 @@ h1{margin:0;font-size:30px;line-height:1.2;font-weight:700}
 .doc{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;border-radius:14px;background:#f4f4f4;color:var(--ink);text-decoration:none;font-size:16px;font-weight:600;transition:background-color .15s}
 .doc:hover{background:#eaeaea}
 .doc small{display:block;font-size:14px;font-weight:400;color:var(--mute)}
+.doc .ico{flex:none}
+.doc .dt{flex:1}
+.wait{flex:none;padding:3px 10px;border-radius:999px;background:#fff8d6;color:#7a5a00;font-size:13px;font-weight:600}
 .label{margin:32px 0 10px;font-size:14px;font-weight:600;color:var(--mute)}
 ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .mini{width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit;font-size:13px;line-height:1.4;text-align:right;color:var(--mute);cursor:pointer;transition:border-color .15s}
@@ -65,8 +68,10 @@ ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr
       </div>
     </div>
 
-    <a class="doc" href="development.html?v=202612081225">
-      <span>טבלת מידות חדשה באתר<small>מה ישתנה ואיך עובדים עם זה</small></span>
+    <a class="doc" href="development.html?v=202612081228">
+      <svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 3v5h5M9 13h6M9 17h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="dt">טבלת מידות חדשה באתר<small>מה ישתנה ואיך עובדים עם זה</small></span>
+      <span class="wait">ממתין לאישור</span>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
 
@@ -83,7 +88,7 @@ ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr
 </div>
 <script>
 {
-var VIEWS={"mobile": {"src": "option-4-product-strip.html?v=202612081225", "w": 450, "h": 904, "title": "#7 בטלפון"}, "desktop": {"src": "option-7-desktop.html?v=202612081225", "w": 1440, "h": 900, "title": "#7 במחשב"}, "1": {"src": "option-1.html?v=202612081225", "w": 450, "h": 904, "title": "#1 בטלפון"}, "2": {"src": "option-2.html?v=202612081225", "w": 450, "h": 904, "title": "#2 בטלפון"}, "3": {"src": "option-3.html?v=202612081225", "w": 450, "h": 904, "title": "#3 בטלפון"}, "4": {"src": "option-4.html?v=202612081225", "w": 450, "h": 904, "title": "#4 בטלפון"}, "5": {"src": "option-1-large-table.html?v=202612081225", "w": 450, "h": 904, "title": "#5 בטלפון"}, "6": {"src": "option-4-large-table.html?v=202612081225", "w": 450, "h": 904, "title": "#6 בטלפון"}, "8": {"src": "option-4-name-tag.html?v=202612081225", "w": 450, "h": 904, "title": "#8 בטלפון"}};
+var VIEWS={"mobile": {"src": "option-4-product-strip.html?v=202612081228", "w": 450, "h": 904, "title": "#7 בטלפון"}, "desktop": {"src": "option-7-desktop.html?v=202612081228", "w": 1440, "h": 900, "title": "#7 במחשב"}, "1": {"src": "option-1.html?v=202612081228", "w": 450, "h": 904, "title": "#1 בטלפון"}, "2": {"src": "option-2.html?v=202612081228", "w": 450, "h": 904, "title": "#2 בטלפון"}, "3": {"src": "option-3.html?v=202612081228", "w": 450, "h": 904, "title": "#3 בטלפון"}, "4": {"src": "option-4.html?v=202612081228", "w": 450, "h": 904, "title": "#4 בטלפון"}, "5": {"src": "option-1-large-table.html?v=202612081228", "w": 450, "h": 904, "title": "#5 בטלפון"}, "6": {"src": "option-4-large-table.html?v=202612081228", "w": 450, "h": 904, "title": "#6 בטלפון"}, "8": {"src": "option-4-name-tag.html?v=202612081228", "w": 450, "h": 904, "title": "#8 בטלפון"}};
 var cur='mobile', ctl=[].slice.call(document.querySelectorAll('[data-v]'));
 function show(v){
   if(!VIEWS[v])v='mobile';
